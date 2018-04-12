@@ -1,4 +1,4 @@
-* a. Acessar o Eclipse e acessar o menu `New` > `Dynamic Web Project`;
+* a. Abrir o Eclipse e acessar o menu `New` > `Dynamic Web Project`;
 
 * b. Prosseguir e finalizar para iniciar o projeto;
 
