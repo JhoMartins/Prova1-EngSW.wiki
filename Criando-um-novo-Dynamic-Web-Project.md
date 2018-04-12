@@ -1,4 +1,4 @@
-### 1 Criação de um novo projeto
+### 1. Criação de um novo projeto
 
 * a. Abrir o Eclipse e acessar o menu `New` > `Dynamic Web Project`;
 
