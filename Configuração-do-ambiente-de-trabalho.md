@@ -149,4 +149,4 @@
 
 * v. Clicar em ´Run Servlet´, que fica localizado na aba superior da tela.
 
-* n. Irá aparecer uma nova janela apresentando a mensagem que foi digitada anteriormente.
+* w. Irá aparecer uma nova janela apresentando a mensagem que foi digitada anteriormente.
