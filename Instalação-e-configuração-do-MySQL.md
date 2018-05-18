@@ -1,4 +1,5 @@
-### 1.Instalar MySQL.
+### 1.Instalar e configurar o MySQL.
+
 *a. Clique no botão `Add`, irá abrir uma nova janela;
 
 *b. Clique em `Accept Terms` e depois no `Next`;
