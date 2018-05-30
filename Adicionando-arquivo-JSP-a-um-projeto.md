@@ -6,7 +6,7 @@
 
 * c. Se esse tipo de arquivo não aparecer nessa lista, clicar em `Other`.
 
-* d.1. Selecionar a aba `Web`, e clicar em `JSP File` e clicar em `Next`.
+* d. Selecionar a aba `Web`, e clicar em `JSP File` e clicar em `Next`.
 
 * e. Renomear o arquivo para `Index.jsp` e clicar em `Finish`.
 
