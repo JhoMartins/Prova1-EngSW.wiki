@@ -1,5 +1,5 @@
 # Procedimentos para Criar um Projeto Maven
-* a. No Sts ou no Eclipse, com o plugin M2Eclipse, vamos criar um projeto do tipo Maven com wizard **File>New Project>Maven>Maven Project**
+* a. No Sts ou no Eclipse, com o plugin M2Eclipse, vamos criar um projeto do tipo Maven com wizard `File` > New Project>Maven>Maven Project**
 
 * b. No Wizard escolha o tipo **maven-archetype-webapp**,A palavra archetype é referente a um plugin que gera o código do projeto web,Na verdade, o Maven é independente de IDE, e você pode crair, compilar e distribuir projetos, tudo por linha de comando, portanto, neste caso,o Eclipse ou o STS estão apenas simplificando o trabalho.
 
