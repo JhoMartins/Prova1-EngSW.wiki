@@ -6,4 +6,4 @@
 `angular.module('AppCarro').constant("APP_CONFIG", {"API_REST" : "/rest"});`
 
 * c. Entre as aspas à frente de `API_REST`, digitar o endereço do projeto:
-`angular.module('AppCarro').constant("APP_CONFIG", {"API_REST" : "**http://localhost:8080/Carros**/rest"});`
+`angular.module('AppCarro').constant("APP_CONFIG", {"API_REST" : "http://localhost:8080/Carros/rest"});`
