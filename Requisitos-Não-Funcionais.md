@@ -6,15 +6,7 @@
 
 * d. Criar banco de dados `Livro` através do `MySQL Workbench 6.3 CE` (RNF-4);
 
-* d.1. Criar a tabela `Carro` com os seguintes campos: (RNF-5)
-- ID,
-- Nome,
-- Descricao,
-- URL_foto,
-- URL_video,
-- Latitude,
-- Longitude,
-- Tipo;
+* d.1. Criar a tabela `Carro` com os seguintes campos: ID, Nome, Descricao, URL_foto, URL_video, Latitude, Longitude, Tipo (RNF-5) ;
 
 * e. Utilizar `Maven` para auxiliar no processo de compilação e gerenciamento do projeto (RNF-6);
 
